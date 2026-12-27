@@ -6,6 +6,7 @@ Research interests: **AI Agent**, **Benchmark**, long-horizon continual learning
 <p>
   <a href="https://ricky-s-tu.github.io/">Homepage</a> ·
   <a href="https://scholar.google.com/citations?user=s4zBu28AAAAJ">Google Scholar</a> ·
+  <a href="https://orcid.org/0009-0008-6896-1269">ORCID</a> ·
   <a href="https://huggingface.co/R1ckyTu">Hugging Face</a> ·
   <a href="https://www.linkedin.com/in/ricky-tu/">LinkedIn</a>
 </p>
